@@ -1,34 +1,14 @@
-    Introduction
-Description of the physics problem.
-Physical motivation.
-Objectives of the study.
+#Introduction
+Describe the physics problem.
 
-    Theory
-Relevant physics equations.
-Description of the differentiation methods used.
-Expected behavior of the numerical methods.
+#Theory
+Present relevant equations and concepts.
 
-    Computational Method
-Description of the algorithm.
-Data source (generated data, simulation, or experimental data).
-Flowchart or pseudocode (optional).
+#Numerical Methods
+Discuss algorithms and implementation.
 
-    Results
-Include:
-Graphs
-Numerical results
-Comparison of differentiation methods
+#Results
+Show simulations, plots, and validation.
 
-    Error Analysis
-Discuss:
-Truncation error.
-Effect of step size.
-Comparison of forward, backward, and central differences.
-Sources of numerical error.
-If an analytical solution exists, compute and discuss convergence as the step size decreases.
-
-    Conclusions
-Main findings.
-Best-performing numerical method.
-Limitations and possible improvements.
-
+#Conclusions
+Discuss successes, limitations, and future work.
