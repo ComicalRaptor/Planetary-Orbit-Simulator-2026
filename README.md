@@ -10,3 +10,16 @@ Numerical method
 Expected outputs
 
 Software features
+
+README
+Must include:
+
+Project description
+
+Physics motivation
+
+Installation instructions
+
+Example usage
+
+Dependencies
