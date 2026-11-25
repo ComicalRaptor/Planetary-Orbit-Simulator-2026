@@ -1,14 +1,14 @@
-#Introduction
+# Introduction
 Describe the physics problem.
 
-#Theory
+# Theory
 Present relevant equations and concepts.
 
-#Numerical Methods
+# Numerical Methods
 Discuss algorithms and implementation.
 
-#Results
+# Results
 Show simulations, plots, and validation.
 
-#Conclusions
+# Conclusions
 Discuss successes, limitations, and future work.
