@@ -1,2 +1,5 @@
 Requirements:
 
+1. numpy is required, in a git hub codespace you can send "pip install numpy" into the terminal
+2. Python extension by @Microsoft is also required and recommended
+3. 
