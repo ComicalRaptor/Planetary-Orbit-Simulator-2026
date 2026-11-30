@@ -1,4 +1,4 @@
-Requirements:
+Requirements;
 
 1. Python extension by @Microsoft is required and recommended
 2. numpy is required, in a git hub codespace you can send "pip install numpy" into the terminal
