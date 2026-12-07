@@ -1,4 +1,4 @@
-# Computational-Physics-Final-2026
+# Planetary-Orbit-Simulator-2026
 A Repository for my computational physics final.
 As a physics major, I hope to learn as much as I can about space, so I decided to make my Computational physics project on something astrophysics-related!
 
