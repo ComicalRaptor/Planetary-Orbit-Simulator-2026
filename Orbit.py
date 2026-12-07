@@ -148,8 +148,8 @@ if ques1 in confirmations:
 elif ques1 in denials:
     vc = eov(c, a, u) / 1000
     vf = eov(f, a, u) / 1000
-    ec = ev(vc) / 1000 # Calculate the Escape Velocity in km/s
-    ef = ev(vf) / 1000 # Calculate the Escape Velocity in km/s
+    ec = ev(vc) / 1000 # Calculate the close Escape Velocity in km/s
+    ef = ev(vf) / 1000 # Calculate the far Escape Velocity in km/s
 
 # Calculate the correct Period
 if ques1 in confirmations:
