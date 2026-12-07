@@ -3,4 +3,4 @@ Requirements;
 1. Python extension by @Microsoft is required and recommended
 2. numpy is required, in a git hub codespace you can send "pip install numpy" into the terminal
 3. matplotlib is required, install into codespace same way as numpy but replace numpy with matplotlib in the string
-4. I'm not sure of the tech requirements, but any computer should be able to complete the program given enough time. The most intensive part of the program is the animation creation.
+4. I am not sure of the tech requirements, but any computer should be able to complete the program given enough time. The most intensive part of the program is the animation creation.
