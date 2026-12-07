@@ -1,0 +1,16 @@
+			Orbited Object
+Mass:	1.0 M☉
+Radius:	1.0 R☉
+Gravity:	274143.5908198804 Km/s²
+Volume:	0.9988951918229434 V☉
+Density:	1.0011060301281862 d☉
+			Orbiting Object
+Mass:	1.0 M🜨
+Radius:	1.0 R🜨
+Gravity:	9820.302293385645 m/s²
+Volume:	0.999997153687423 V🜨
+Density:	1.0000028463206785 d🜨
+Orbital Radius:	1.0 AU
+Orbital Velocity:	29.78162188405542 km/s
+Orbital Period:	1.000805484358881 yrs
+Escape Velocity:	0.04211757357789854 km/s
