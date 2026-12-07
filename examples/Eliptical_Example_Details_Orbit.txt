@@ -1,0 +1,19 @@
+			Orbited Object
+Mass:	1.0 M☉
+Radius:	1.0 R☉
+Gravity:	274143.5908198804 Km/s²
+Volume:	0.9988951918229434 V☉
+Density:	1.0011060301281862 d☉
+			Orbiting Object
+Mass:	1.0 M🜨
+Radius:	1.0 R🜨
+Gravity:	9820.302293385645 m/s²
+Volume:	0.999997153687423 V🜨
+Density:	1.0000028463206785 d🜨
+Closest Point:	1.0 AU
+Farthest Point:	17.0 AU
+Closest Point Velocity:	40.93098572414405 km/s
+Farthest Point Velocity:	2.407705042596709 km/s
+Orbital Period:	27.02174807768979 yrs
+Closest Point Escape Velocity:	0.057885155132384056 km/s
+Farthest Point Escape Velocity:	0.0034050091254343566 km/s

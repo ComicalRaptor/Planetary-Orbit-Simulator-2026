@@ -203,7 +203,7 @@ elif ques1 in denials:
     k = aAU - cAU
     x = aAU * np.sin(theta) - k
     y = bAU * np.cos(theta)
-    dist = aAU + bAU + 1
+    dist = fAU + 1
     ax = plt.axes(xlim=(-dist, dist), ylim=(-dist, dist))
 
 orbitor, = ax.plot([], [], 'r.', markersize=15)
