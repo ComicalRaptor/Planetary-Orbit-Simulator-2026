@@ -217,7 +217,7 @@ def animate(i):
 
 ani = fa(fig, animate, frames=n_points, interval=200, repeat=False)
 plt.legend()
-#ani.save("Orbit.gif", writer='pillow', fps=30)
+ani.save("Orbit.gif", writer='pillow', fps=30)
 
 print("Animation made and saved...")
 
