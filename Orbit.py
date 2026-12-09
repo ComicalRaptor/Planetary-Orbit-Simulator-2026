@@ -65,7 +65,7 @@ solM = 1.988 * 10**30 # Solar Mass in kg
 M = float(ChrChk("Enter a Mass in Solar Masses:\t")) * solM # Mass of object at the center of gravity
 earm = 5.9722 * 10**24 # Earthen Mass in kg
 m = float(ChrChk("Enter a Mass in Earthen Masses:\t")) * earm # Mass of orbiting object
-AU = 149597871000 #AU to m conversion
+AU = 149597871 * 1000 #AU to m conversion
 
 ques1 = que("Is the Orbit circular?\t")
 
@@ -84,8 +84,8 @@ ques2 = que("Do you want extra details (density, volume, etc.)?\t")
 if ques2 in confirmations:
     conf()
     # this variables are mainly for fun
-    solr = 695700 # Solar Radii in km
-    earr = 6371 # Earth's Radii in km
+    solr = 695700 * 1000 # Solar Radii in km
+    earr = 6371 * 1000 # Earth's Radii in km
     rM = float(ChrChk("In Solar radii, What is the radius of the Orbited Object?\t")) * solr # radius of mass M object
     rm = float(ChrChk("In Earth radii, What is the radius of the Orbiting Object?\t")) * earr # radius of mass m object
 
@@ -144,12 +144,12 @@ u = G * (M + m) # Standard Gravitational Parameter
 # Calculate the correct Velocity in km/s
 if ques1 in confirmations:
     v = cov(R, M) / 1000
-    e = ev(v) / 1000 # Calculate the Escape Velocity in km/s
+    e = ev(v) # Calculate the Escape Velocity in km/s
 elif ques1 in denials:
     vc = eov(c, a, u) / 1000
     vf = eov(f, a, u) / 1000
-    ec = ev(vc) / 1000 # Calculate the close Escape Velocity in km/s
-    ef = ev(vf) / 1000 # Calculate the far Escape Velocity in km/s
+    ec = ev(vc) # Calculate the close Escape Velocity in km/s
+    ef = ev(vf)# Calculate the far Escape Velocity in km/s
 
 # Calculate the correct Period
 if ques1 in confirmations:
@@ -169,14 +169,14 @@ elif T >= 31536000:
     Tw = f"{T / 31536000} yrs" # this would mean orbit period is in years
 
 if ques2 in confirmations:
-    VM = (4 * pi * rM**3) / 3 # Volume of mass M object
-    Vm = (4 * pi * rm**3) / 3 # Volume of mass M object
-    solV = 1.412 * 10**18
-    earV = 1.08321 * 10**12
+    VM = (4 * pi * (rM/1000)**3) / 3 # Volume of mass M object
+    Vm = (4 * pi * (rm/1000)**3) / 3 # Volume of mass M object
+    solV = (4 * pi * (solr/1000)**3) / 3 #1.412 * 10**18
+    earV = (4 * pi * (earr/1000)**3) / 3 #1.08321 * 10**12
     dM = M / VM # Density of mass M object
     dm = m / Vm # Density of mass M object
-    gM = ((G * M) / rM**2) / 1000 # Gravity of mass M in km/s^2
-    gm = (G * m) / rm**2 / 1000 # Gravity of mass m in km/s^2
+    gM = ((G * M) / rM**2) # Gravity of mass M in km/s^2
+    gm = (G * m) / rm**2 # Gravity of mass m in km/s^2
     sr = rM / solr # orbited's radius in solar radii
     sV = VM / solV # orbited's Volume in solar Volumes
     sd = SM / sV # orbited's Density in solar Densities
@@ -217,7 +217,7 @@ def animate(i):
 
 ani = fa(fig, animate, frames=n_points, interval=200, repeat=False)
 plt.legend()
-ani.save("Orbit.gif", writer='pillow', fps=30)
+#ani.save("Orbit.gif", writer='pillow', fps=30)
 
 print("Animation made and saved...")
 
@@ -233,7 +233,7 @@ with open("Orbit_Details.txt", "w") as f:
         f.write("\t\t\tOrbiting Object\n")
         f.write(f"Mass:\t{Em} M🜨\n")
         f.write(f"Radius:\t{er} R🜨\n")
-        f.write(f"Gravity:\t{gm} m/s\u00b2\n")
+        f.write(f"Gravity:\t{gm} km/s\u00b2\n")
         f.write(f"Volume:\t{eV} V🜨\n")
         f.write(f"Density:\t{ed} d🜨\n")
     elif ques2 in denials: # Standard info if not asked for
