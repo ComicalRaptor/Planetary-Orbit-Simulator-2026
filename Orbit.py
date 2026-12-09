@@ -202,9 +202,10 @@ elif ques1 in denials:
     y = bAU * np.cos(theta)
     dist = fAU + 1
 
-fig, ax = plt.subplots(figsize=(10, 10))
+fig, ax = plt.subplots(figsize=(7, 7))
 ax.set_xlim(-dist, dist)
 ax.set_ylim(-dist, dist)
+ax.set_xlabel("Distance in AU's")
 orbitor, = ax.plot([], [], 'b.', markersize=15)
 ax.plot(0, 0, 'X', markersize=5, color=star(SM), label = "Orbited Object (Most likely a Star)")
 ax.plot(x, y, 'b-', label = "Orbiting Object (Most likely a Planet)")
