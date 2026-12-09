@@ -180,9 +180,9 @@ if ques2 in confirmations:
     sr = rM / solr # orbited's radius in solar radii
     sV = VM / solV # orbited's Volume in solar Volumes
     sd = SM / sV # orbited's Density in solar Densities
-    er = rm / earr # orbitor's radius in Earth radii
-    eV = Vm / earV # orbitor's Volume in Earth Volumes
-    ed = Em / eV # orbitor's Density in Earth Densities
+    er = rm / earr # orbiter's radius in Earth radii
+    eV = Vm / earV # orbiter's Volume in Earth Volumes
+    ed = Em / eV # orbiter's Density in Earth Densities
 
 print("Completed Calculations, moving on to plot creations...\nThis may take a while...")
 
@@ -206,14 +206,14 @@ fig, ax = plt.subplots(figsize=(7, 7))
 ax.set_xlim(-dist, dist)
 ax.set_ylim(-dist, dist)
 ax.set_xlabel("Distance in AU's")
-orbitor, = ax.plot([], [], 'b.', markersize=15)
+orbiter, = ax.plot([], [], 'b.', markersize=15)
 ax.plot(0, 0, 'X', markersize=5, color=star(SM), label = "Orbited Object (Most likely a Star)")
 ax.plot(x, y, 'b-', label = "Orbiting Object (Most likely a Planet)")
 plt.grid(True, lw=0.3)
 
 def animate(i):
-    orbitor.set_data([x[i]], [y[i]])
-    return orbitor
+    orbiter.set_data([x[i]], [y[i]])
+    return orbiter
 
 ani = fa(fig, animate, frames=n_points, interval=200, repeat=False)
 plt.legend()
