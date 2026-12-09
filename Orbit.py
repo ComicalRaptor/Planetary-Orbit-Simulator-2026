@@ -191,25 +191,24 @@ plt.style.use('dark_background')
 
 n_points = 360
 theta = np.linspace(0, 2 * pi, n_points)
-fig, ax = plt.subplots(figsize=(5, 5))
 
 if ques1 in confirmations:
     x = RAU * np.sin(theta)
     y = RAU * np.cos(theta)
     dist = RAU + 1
-    ax = plt.axes(xlim=(-dist, dist), ylim=(-dist, dist))
-
 elif ques1 in denials:
     k = aAU - cAU
     x = aAU * np.sin(theta) - k
     y = bAU * np.cos(theta)
     dist = fAU + 1
-    ax = plt.axes(xlim=(-dist, dist), ylim=(-dist, dist))
 
-orbitor, = ax.plot([], [], 'r.', markersize=15)
+fig, ax = plt.subplots(figsize=(10, 10))
+ax.set_xlim(-dist, dist)
+ax.set_ylim(-dist, dist)
+orbitor, = ax.plot([], [], 'b.', markersize=15)
 ax.plot(0, 0, 'X', markersize=5, color=star(SM), label = "Orbited Object (Most likely a Star)")
-plt.grid(True, lw=0.3)
 ax.plot(x, y, 'b-', label = "Orbiting Object (Most likely a Planet)")
+plt.grid(True, lw=0.3)
 
 def animate(i):
     orbitor.set_data([x[i]], [y[i]])
@@ -222,7 +221,7 @@ ani.save("Orbit.gif", writer='pillow', fps=30)
 print("Animation made and saved...")
 
 # Extra Info into Document
-with open("Details_Orbit.txt", "w") as f:
+with open("Orbit_Details.txt", "w") as f:
     if ques2 in confirmations: # Detailed info if asked for
         f.write("\t\t\tOrbited Object\n")
         f.write(f"Mass:\t{SM} M☉\n")
